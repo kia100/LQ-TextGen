@@ -3,7 +3,7 @@ This repository holds the source to the program that was used to produce text fo
 
 ## What you will need
 * Preferably a pre-Embarcardo version of Dev C++, or CodeBlocks
-* WinBGIm installed into your compiler (see [here](https://home.cs.colorado.edu/~main/bgi/dev-c++/) for Dev C++ or [here](https://www.geeksforgeeks.org/cpp/include-graphics-h-codeblocks/) for CodeBlocks. Both offer download links)
+* WinBGIm installed into your compiler (yep this is one strange computer program) see [here](https://home.cs.colorado.edu/~main/bgi/dev-c++/) for Dev C++ or [here](https://www.geeksforgeeks.org/cpp/include-graphics-h-codeblocks/) for CodeBlocks. Both offer download links.
 
 ## Compilation
 Open the project file and hit the compiler button. It is advised to compile against an 86x Debug release configuration.
