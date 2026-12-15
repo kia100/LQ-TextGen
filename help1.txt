@@ -1,0 +1,16 @@
+MOVEMENT AND LOOKING AROUND
+You may use the arrow keys to turn
+and move in the direction you're
+currently facing. Holding down the
+SHIFT key will either slow you down
+or increase your speed depending on
+whether you have Autorun enabled or
+not.
+
+Keep in mind that modern source
+ports already have mouselook and
+WASD controls enabled by default.
+Source ports that are conservative
+by nature will instead require you
+to press the \ key to use your mouse
+for freelook.

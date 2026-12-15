@@ -1,0 +1,13 @@
+To reconfigure your keys and mouse
+buttons, open the Options menu and look
+for entries like 'Configure Mouse' or
+'Configure Keys'.
+
+JUMPING AND SWIMMING
+On dry land, pressing the SPACEBAR will
+make you jump up. When in a liquid, it
+will instead make you swim directly to
+the surface, regardless of your
+orientation. Use it in situations when
+you get lost and can't fathom out your
+position.

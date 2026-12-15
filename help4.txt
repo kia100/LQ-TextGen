@@ -1,0 +1,12 @@
+Some doors require keys inorder to be
+opened, and often feature a depiction
+of that key. Find it, come back and
+touch the door.
+
+Often, pressing a button will affect
+a nearby object. Some can be pressed
+multiple times and will come back out
+after being pressed in. They are
+animated to make them easier to find
+and distinguish from the surrounding
+decorations and walls.

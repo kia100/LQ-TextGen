@@ -1,0 +1,13 @@
+To swim in a particular direction,
+look in that direction and press the
+forward key. If you don't have an
+environmental suit, trying to swim
+in toxic slime or red lava will
+damage or even kill you.
+
+INTERACTING WITH THE ENVIRONMENT
+To open doors and push buttons, merely
+touch them by moving into them. If a
+door or gate can't be opened, usually
+a message will pop up, explaining the
+reason.
